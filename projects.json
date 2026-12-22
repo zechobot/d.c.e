@@ -1,0 +1,25 @@
+{
+  "eyebrow": "OUR WORK",
+  "title": "PROJECT SHOWCASE",
+  "description": "Explore selected initiatives and projects from Deluxe Corp Empire.",
+  "items": [
+    {
+      "name": "Project Alpha",
+      "category": "Development",
+      "status": "Completed",
+      "description": "A completed initiative focused on building a better community experience."
+    },
+    {
+      "name": "Project Beta",
+      "category": "Operations",
+      "status": "Ongoing",
+      "description": "An ongoing project developed through teamwork and coordination."
+    },
+    {
+      "name": "Project Gamma",
+      "category": "Expansion",
+      "status": "Planning",
+      "description": "A planned initiative for future growth and new opportunities."
+    }
+  ]
+}

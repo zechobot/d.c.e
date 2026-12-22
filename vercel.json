@@ -1,9 +1,16 @@
-
 {
-  "version": 2,
   "cleanUrls": true,
   "trailingSlash": false,
   "headers": [
+    {
+      "source": "/config/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
     {
       "source": "/assets/(.*)",
       "headers": [
