@@ -950,3 +950,21 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* DELUXE CORP EMPIRE - HERO ART */
+.hero-background {
+  background-image:
+    linear-gradient(
+      90deg,
+      #080808 0%,
+      rgba(8, 8, 8, .88) 42%,
+      rgba(8, 8, 8, .35) 100%
+    ),
+    url("hero-art.svg");
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
