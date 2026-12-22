@@ -1,0 +1,21 @@
+{
+  "eyebrow": "CAREER OPPORTUNITIES",
+  "title": "JOIN OUR TEAM",
+  "description": "Discover available roles and opportunities within Deluxe Corp Empire.",
+  "items": [
+    {
+      "role": "Marketing",
+      "department": "Marketing",
+      "type": "Community",
+      "status": "Open",
+      "description": "Help introduce company activities and connect with the community."
+    },
+    {
+      "role": "Staff",
+      "department": "Operations",
+      "type": "Internal",
+      "status": "Coming Soon",
+      "description": "More opportunities will be announced here."
+    }
+  ]
+}

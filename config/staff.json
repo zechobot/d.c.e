@@ -1,0 +1,53 @@
+{
+  "eyebrow": "OUR PEOPLE",
+  "title": "STAFF & ORGANIZATION",
+  "description": "Meet the people and leadership structure behind Deluxe Corp Empire.",
+  "structure": [
+    {
+      "title": "Founder",
+      "level": 0
+    },
+    {
+      "title": "Co-Founder",
+      "level": 1
+    },
+    {
+      "title": "Chief Executive Officer",
+      "level": 2
+    },
+    {
+      "title": "Chief Operating Officer",
+      "level": 3
+    },
+    {
+      "title": "Chief Financial Officer",
+      "level": 3
+    },
+    {
+      "title": "Human Resources Development",
+      "level": 3
+    },
+    {
+      "title": "Head Of Property",
+      "level": 3
+    },
+    {
+      "title": "Supervisor",
+      "level": 4
+    }
+  ],
+  "members": [
+    {
+      "name": "Founder Name",
+      "role": "Founder",
+      "image": "assets/images/staff/founder.jpg",
+      "description": "Company leadership"
+    },
+    {
+      "name": "Staff Name",
+      "role": "Department Staff",
+      "image": "assets/images/staff/staff-01.jpg",
+      "description": "Team member"
+    }
+  ]
+}

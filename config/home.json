@@ -1,0 +1,27 @@
+{
+  "eyebrow": "WELCOME TO DELUXE CORP EMPIRE",
+  "headline": "A LEGACY BUILT ON<br>VISION & EXCELLENCE.",
+  "description": "An independent gaming company focused on creativity, collaboration, and building meaningful experiences.",
+  "primaryButton": {
+    "label": "DISCOVER OUR COMPANY",
+    "url": "about.html"
+  },
+  "secondaryButton": {
+    "label": "EXPLORE PROJECTS",
+    "url": "projects.html"
+  },
+  "stats": [
+    {
+      "value": "01",
+      "label": "Company"
+    },
+    {
+      "value": "09",
+      "label": "Departments & Pages"
+    },
+    {
+      "value": "∞",
+      "label": "Possibilities"
+    }
+  ]
+}

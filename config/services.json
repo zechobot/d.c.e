@@ -1,0 +1,22 @@
+{
+  "eyebrow": "WHAT WE DO",
+  "title": "OUR SERVICES",
+  "description": "Explore the services and capabilities offered by Deluxe Corp Empire.",
+  "items": [
+    {
+      "name": "Property Management",
+      "description": "Property-related services and coordination.",
+      "image": "assets/images/services/service-01.jpg"
+    },
+    {
+      "name": "Marketing Support",
+      "description": "Promotion and community outreach support.",
+      "image": "assets/images/services/service-02.jpg"
+    },
+    {
+      "name": "Modshop Services",
+      "description": "Vehicle customization and related in-game services.",
+      "image": "assets/images/services/service-03.jpg"
+    }
+  ]
+}

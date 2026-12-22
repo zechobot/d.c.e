@@ -1,0 +1,19 @@
+{
+  "eyebrow": "GROW TOGETHER",
+  "title": "OUR PARTNERSHIPS",
+  "description": "We value meaningful collaboration with communities, creators, and organizations.",
+  "items": [
+    {
+      "name": "Partner One",
+      "type": "Community Partner",
+      "description": "A valued collaboration partner.",
+      "image": "assets/images/partnership/partner-01.jpg"
+    },
+    {
+      "name": "Partner Two",
+      "type": "Strategic Partner",
+      "description": "Working together toward shared goals.",
+      "image": "assets/images/partnership/partner-02.jpg"
+    }
+  ]
+}

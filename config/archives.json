@@ -1,0 +1,17 @@
+{
+  "eyebrow": "MOMENTS & MILESTONES",
+  "title": "COMPANY ARCHIVES",
+  "description": "A collection of activities, events, and memorable moments.",
+  "items": [
+    {
+      "title": "Company Gathering",
+      "date": "2026",
+      "image": "assets/images/archives/archive-01.jpg"
+    },
+    {
+      "title": "Community Event",
+      "date": "2026",
+      "image": "assets/images/archives/archive-02.jpg"
+    }
+  ]
+}

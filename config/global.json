@@ -1,0 +1,15 @@
+{
+  "companyName": "DELUXE CORP EMPIRE",
+  "shortName": "DCE",
+  "tagline": "BUILDING LEGACIES. CREATING EXCELLENCE.",
+  "logo": "assets/logo.svg",
+  "contact": {
+    "discord": "https://discord.gg/your-invite",
+    "phone": "+62 8xx-xxxx-xxxx"
+  },
+  "theme": {
+    "gold": "#c9a45c",
+    "goldLight": "#e8cf98",
+    "background": "#090909"
+  }
+}
